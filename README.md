@@ -29,13 +29,13 @@ When to use Claude Code vs Codex vs Gemini CLI vs v0 vs Bolt — by product stag
 | **v0.dev** | UI-first prototyping, React components | Backend logic or data pipelines |
 | **Bolt.new** | Full-stack browser prototyping, fast demos | Production-hardened deployments |
 
-### Core Playbooks *(coming soon)*
+### Core Playbooks
 
-1. **Discovery to prototype** — PRD → clickable prototype in under 2 hours using v0 + Claude Code
-2. **User feedback to prioritized fixes** — Codex + issue triage templates in 1 day
-3. **Large-codebase audit to decision memo** — Gemini CLI for context scan + PM summary template
-4. **Prototype to production-hardening checklist** — Claude Code + promptfoo eval gates
-5. **Cost spike to model-routing redesign** — telemetry review + tiered fallback strategy
+1. **[Discovery to prototype](./playbooks/discovery-to-prototype.md)** — PRD → clickable prototype in under 2 hours using v0 + Claude Code
+2. **[Feedback to fixes](./playbooks/feedback-to-fixes.md)** — User feedback → prioritized fixes shipped in 1 day using Codex + triage templates
+3. **[Codebase audit to decision memo](./playbooks/codebase-audit-to-memo.md)** — Large-codebase audit → PM decision memo using Gemini CLI
+4. **[Prototype to production](./playbooks/prototype-to-production.md)** — Prototype → production-hardening checklist using Claude Code + promptfoo eval gates
+5. **[Cost spike to model routing](./playbooks/cost-spike-to-routing.md)** — Cost spike diagnosis → model-routing redesign using telemetry + tiered fallback strategy
 
 ### Quick-start paths *(coming soon)*
 
