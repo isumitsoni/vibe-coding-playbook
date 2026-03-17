@@ -36,6 +36,8 @@ When to use Claude Code vs Codex vs Gemini CLI vs v0 vs Bolt — by product stag
 3. **[Codebase audit to decision memo](./playbooks/codebase-audit-to-memo.md)** — Large-codebase audit → PM decision memo using Gemini CLI
 4. **[Prototype to production](./playbooks/prototype-to-production.md)** — Prototype → production-hardening checklist using Claude Code + promptfoo eval gates
 5. **[Cost spike to model routing](./playbooks/cost-spike-to-routing.md)** — Cost spike diagnosis → model-routing redesign using telemetry + tiered fallback strategy
+6. **[Debugging to root cause](./playbooks/debugging-to-root-cause.md)** — Claude-generated code breaks; diagnose and fix it without guessing
+7. **[Spec to sprint](./playbooks/spec-to-sprint.md)** — Feature spec to sprint-ready tasks with acceptance criteria an engineer can act on
 
 ### Quick-start paths *(coming soon)*
 
